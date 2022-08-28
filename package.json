@@ -7,12 +7,12 @@
     "start": "node ."
   },
   "author": "innoQ Deutschland GmbH",
-  "engines" : {
-    "node" : ">=6.11.1"
+  "engines": {
+    "node": ">=18.0.0"
   },
   "license": "MIT",
   "dependencies": {
-    "body-parser": "1.15.0",
+    "body-parser": "^1.20.0",
     "cors": "^2.7.1",
     "express": "^4.13.4"
   }
