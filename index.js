@@ -2,7 +2,6 @@
 
 const express = require('express'),
     app = express(),
-    bodyParser = require('body-parser'),
     cors = require('cors'),
     port = process.env.PORT || 8080,
     server = process.env.LVM_PUBLIC_URL || `http://localhost:${port}`;
@@ -27,7 +26,7 @@ const partnerController = new PartnerController(repositories),
 
 // middlewares
 app.use(cors());
-app.use(bodyParser.json());
+app.use(express.json());
 app.use(function (req, res, next) {
     setTimeout(function () {
         next();

@@ -1,19 +1,14 @@
 {
   "name": "crimson-backend",
-  "version": "1.0.0",
-  "description": "Prototype Backend for the Crimson applications",
+  "version": "2.0.0",
   "main": "index.js",
-  "scripts": {
-    "start": "node ."
-  },
-  "author": "innoQ Deutschland GmbH",
-  "engines": {
-    "node": ">=18.0.0"
-  },
   "license": "MIT",
+  "engines": { "node": ">=22.0.0" },
+  "scripts": {
+    "start": "node --watch ."
+  },
   "dependencies": {
-    "body-parser": "^1.20.0",
-    "cors": "^2.7.1",
-    "express": "^4.13.4"
+    "express": "^4.21.0",
+    "cors": "^2.8.5"
   }
 }
